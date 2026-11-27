@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Extorted</title>
+  <link id="site-icon" rel="icon" type="image/png" href="data:image/png;base64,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">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <video id="bg-video" muted loop playsinline preload="metadata" aria-hidden="true">
+    <source src="https://abstractedlol.github.io/Test/assets/bg/bg.mp4" type="video/mp4">
+  </video>
+
+  <header class="navbar">
+    <div class="nav-brand">
+      <a href="#" class="logo-container">
+        <img data-mascot alt="" class="logo-icon-img">
+        <span class="logo-text">Extorted</span>
+      </a>
+    </div>
+
+    <nav class="nav-center">
+      <ul class="nav-links">
+        <li><a href="#dashboard-preview">Dashboard</a></li>
+        <li><a href="#database-section">Database</a></li>
+        <li><a href="#tools">Modules</a></li>
+        <li><a href="#graph-section">Correlation</a></li>
+        <li><a href="#compare">Compare</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-right" id="nav-auth-actions">
+      <button class="btn-login" type="button" data-auth-mode="login">Log in</button>
+      <button class="btn-nav-primary" type="button" data-auth-mode="signup">Sign up</button>
+      <span id="account-name" hidden></span>
+      <button class="btn-login" type="button" id="account-logout" hidden>Log out</button>
+    </div>
+  </header>
+
+  <main class="main-container reveal">
+    <div class="content-col">
+      <div class="hero-brand">
+        <img data-mascot alt="" class="hero-logo-img">
+        <h1 class="hero-heading"><span>Extorted</span></h1>
+      </div>
+
+      <p class="hero-desc">
+        OSINT tools, case files, and correlation graphs.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#tools" class="btn-main-white">Explore Modules</a>
+        <a href="#pricing" class="btn-main-dark">Pricing</a>
+      </div>
+    </div>
+
+    <div class="preview-col" id="dashboard-preview">
+      <section class="dashboard-preview" aria-labelledby="profile-search-title">
+        <div class="preview-window">
+          <span class="preview-window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h2 class="preview-window-label" id="profile-search-title">Profile Search</h2>
+        </div>
+        <div class="preview-profile">
+          <form class="profile-search" id="profile-search">
+            <input id="profile-query" type="search" aria-label="Username to find" placeholder="Search @alex.morgan" maxlength="25" required>
+            <button type="submit">Search</button>
+          </form>
+          <p class="profile-feedback" id="profile-feedback" role="status" hidden></p>
+          <div id="profile-result">
+            <div class="profile-result-content">
+              <div class="preview-profile-header">
+                <div class="preview-avatar" aria-hidden="true"></div>
+                <div>
+                  <h3 id="preview-title">Alex Morgan Monroe</h3>
+                  <p id="preview-handle">@alex.morgan</p>
+                </div>
+              </div>
+              <div class="preview-tabs" role="group" aria-label="Profile preview sections">
+                <button type="button" aria-pressed="true" aria-controls="preview-identity">Identity</button>
+                <button type="button" aria-pressed="false" aria-controls="preview-records">Records</button>
+              </div>
+              <dl class="preview-profile-data" id="preview-identity">
+                <div class="profile-username-row"><dt>Username</dt><dd id="profile-username">@alex.morgan</dd></div>
+                <div><dt>Name</dt><dd id="profile-name">Alex Morgan Monroe</dd></div>
+                <div><dt>IP</dt><dd id="profile-ip">198.51.100.32</dd></div>
+                <div><dt>E-mail</dt><dd id="profile-email">alexmorg194@example.com</dd></div>
+              </dl>
+              <div class="preview-records" id="preview-records" hidden>
+                <p class="preview-records-label">Platforms</p>
+                <div class="preview-records-list" tabindex="0" role="region" aria-label="Platform records">
+                  <article class="preview-record">
+                    <h4>
+                      <span class="platform-icon platform-tiktok" aria-hidden="true">
+                        <svg viewBox="-2 -2 28 28" width="16" height="16" focusable="false">
+                          <defs><path id="tiktok-note" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"></path></defs>
+                          <use href="#tiktok-note" fill="#25f4ee" transform="translate(-1 -.6)"></use>
+                          <use href="#tiktok-note" fill="#fe2c55" transform="translate(1 .7)"></use>
+                          <use href="#tiktok-note" fill="#fff"></use>
+                        </svg>
+                      </span>
+                      TikTok
+                    </h4>
+                    <dl>
+                      <div><dt>User</dt><dd>TheRealAlexM</dd></div>
+                      <div><dt>Joined</dt><dd><time datetime="2020-09-18">Sep 18, 2020</time></dd></div>
+                      <div><dt>Password</dt><dd class="record-mask">I**J</dd></div>
+                    </dl>
+                  </article>
+                  <article class="preview-record">
+                    <h4><span class="platform-icon platform-instagram" aria-hidden="true"></span>Instagram</h4>
+                    <dl>
+                      <div><dt>User</dt><dd>alex.m.frames</dd></div>
+                      <div><dt>Joined</dt><dd><time datetime="2018-06-07">Jun 7, 2018</time></dd></div>
+                      <div><dt>Password</dt><dd class="record-mask">m***8</dd></div>
+                    </dl>
+                  </article>
+                  <article class="preview-record">
+                    <h4><span class="platform-icon platform-youtube" aria-hidden="true"></span>YouTube</h4>
+                    <dl>
+                      <div><dt>User</dt><dd>AlexMorganClips</dd></div>
+                      <div><dt>Joined</dt><dd><time datetime="2021-02-12">Feb 12, 2021</time></dd></div>
+                      <div><dt>Password</dt><dd class="record-mask">R****2</dd></div>
+                    </dl>
+                  </article>
+                </div>
+              </div>
+              <div class="preview-profile-meter" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <section class="api-strip" aria-label="Provider ticker">
+    <div class="api-strip-viewport">
+      <div class="api-strip-track">
+        <ul class="api-strip-list" aria-label="Reference providers">
+          <li>LeakCheck</li>
+          <li>Snusbase</li>
+          <li>DeHashed</li>
+          <li>IntelX</li>
+          <li>BreachDirectory</li>
+          <li>LeakOSINT</li>
+          <li>OathNet</li>
+          <li>osint.pro</li>
+          <li>Kryptonite</li>
+          <li>Hudson Rock</li>
+          <li>HackCheck</li>
+          <li>Noimosiny</li>
+          <li>Opsis</li>
+          <li>Onfido</li>
+          <li>DomainIntel</li>
+          <li>Scrapely</li>
+          <li>Ithil</li>
+          <li>Shodan</li>
+          <li>SEON</li>
+          <li>Genesis</li>
+          <li>Breach.vip</li>
+          <li>Melissa</li>
+          <li>IntelFetch</li>
+          <li>Inf0sec</li>
+          <li>LeakSight</li>
+          <li>Crowsint</li>
+          <li>Infodra</li>
+          <li>OsintCat</li>
+          <li>OsintDog</li>
+          <li>Breach.rip</li>
+          <li>BreachLookup</li>
+          <li>Logoutify</li>
+          <li>DBSearcher</li>
+          <li>mektoube</li>
+          <li>Local DB</li>
+          <li>doxbin.com</li>
+          <li>GeoSpy</li>
+          <li>Minecraft OSINT</li>
+          <li>TiktokSINT</li>
+        </ul>
+      </div>
+    </div>
+    <button class="api-strip-toggle" type="button" aria-label="Pause ticker" hidden>
+      <span class="api-strip-icon" aria-hidden="true"></span>
+    </button>
+  </section>
+
+  <section id="database-section" class="database-section reveal">
+    <div class="database-header">
+      <span class="database-tag">INDEX INTELLIGENCE</span>
+      <h2 class="database-title">Our Database</h2>
+      <p class="database-desc">Example database metrics for the dashboard preview.</p>
+    </div>
+
+    <div class="metrics-grid">
+      <div class="metric-box">
+        <span class="metric-num scrambler" data-final="943B+">943B+</span>
+        <span class="metric-name">Indexed Records</span>
+        <span class="metric-sub">Raw credentials, darknet leaks & breach archives</span>
+      </div>
+      <div class="metric-box">
+        <span class="metric-num scrambler" data-final="62">62</span>
+        <span class="metric-name">External APIs</span>
+        <span class="metric-sub">Simultaneous parallel scan connectors</span>
+      </div>
+      <div class="metric-box">
+        <span class="metric-num scrambler" data-final="7TB">7TB</span>
+        <span class="metric-name">Local Data</span>
+        <span class="metric-sub">Dedicated offline fast-access storage</span>
+      </div>
+      <div class="metric-box">
+        <span class="metric-num scrambler" data-final="430ms">430ms</span>
+        <span class="metric-name">Avg Response</span>
+        <span class="metric-sub">In-memory query optimization</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools" class="tools-section reveal">
+    <div class="tools-heading-block">
+      <span class="tools-category-tag">MODULES</span>
+      <h2 class="tools-main-title">Every tool in the panel.</h2>
+      <p class="tools-main-desc">A preview of the module catalog.</p>
+    </div>
+
+    <div class="tools-grid">
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </div>
+        <h3 class="tool-name">Username Lookup</h3>
+        <p class="tool-desc">Cross-reference target usernames across platforms, breach dumps, and forums.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </div>
+        <h3 class="tool-name">E-mail Lookup</h3>
+        <p class="tool-desc">Extract associations, passwords, and linked services connected to an email.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <rect x="3" y="4" width="18" height="16" rx="3"></rect>
+            <circle cx="9" cy="10" r="2"></circle>
+            <line x1="15" y1="8" x2="17" y2="8"></line>
+            <line x1="15" y1="12" x2="17" y2="12"></line>
+            <line x1="7" y1="16" x2="17" y2="16"></line>
+          </svg>
+        </div>
+        <h3 class="tool-name">Name Lookup</h3>
+        <p class="tool-desc">Filter full names against public registries, voter records, and public indexes.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10z"></path>
+          </svg>
+        </div>
+        <h3 class="tool-name">IP Lookup</h3>
+        <p class="tool-desc">Query geolocation, ISP details, VPN detection, and hosting range intelligence.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <rect x="2" y="6" width="20" height="12" rx="3"></rect>
+            <line x1="6" y1="12" x2="10" y2="12"></line>
+            <line x1="8" y1="10" x2="8" y2="14"></line>
+            <circle cx="15" cy="12" r="1"></circle>
+            <circle cx="18" cy="12" r="1"></circle>
+          </svg>
+        </div>
+        <h3 class="tool-name">FiveM OSINT</h3>
+        <p class="tool-desc">Extract identifiers, CFX endpoints, player license keys, and server records.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </div>
+        <h3 class="tool-name">Telegram OSINT</h3>
+        <p class="tool-desc">Resolve Telegram IDs, historical usernames, mutual channels, and phone links.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M18 6h0a14.5 14.5 0 0 0-4-1.2 9.8 9.8 0 0 0-.4 1 12.3 12.3 0 0 0-3.2 0 9.8 9.8 0 0 0-.4-1A14.5 14.5 0 0 0 6 6C3.5 9.7 2.8 13.3 3.1 16.9a14.7 14.7 0 0 0 4.5 2.3c.4-.5.7-1 1-1.6a9.5 9.5 0 0 1-1.6-.8l.4-.3a10.5 10.5 0 0 0 9.2 0l.4.3a9.5 9.5 0 0 1-1.6.8c.3.6.6 1.1 1 1.6a14.7 14.7 0 0 0 4.5-2.3c.4-4.2-.7-7.8-2.9-10.9z"></path>
+            <circle cx="9" cy="12" r="1"></circle>
+            <circle cx="15" cy="12" r="1"></circle>
+          </svg>
+        </div>
+        <h3 class="tool-name">Discord ID Lookup</h3>
+        <p class="tool-desc">Inspect creation dates, badges, connected platforms, and server footprints.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <path d="M12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"></path>
+          </svg>
+        </div>
+        <h3 class="tool-name">E-mail Footprint</h3>
+        <p class="tool-desc">Detect existing accounts registered under a selector across 400+ platforms.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            <path d="M11 8v6"></path>
+            <path d="M8 11h6"></path>
+          </svg>
+        </div>
+        <h3 class="tool-name">Username Footprint</h3>
+        <p class="tool-desc">Scan exact handle registrations across social media, gaming, and code repos.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <rect x="5" y="5" width="14" height="14" rx="2" transform="rotate(15 12 12)"></rect>
+          </svg>
+        </div>
+        <h3 class="tool-name">Roblox Lookup</h3>
+        <p class="tool-desc">Trace user ID history, previous usernames, group roles, and friends lists.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+            <line x1="10" y1="20" x2="14" y2="4"></line>
+          </svg>
+        </div>
+        <h3 class="tool-name">IntelX</h3>
+        <p class="tool-desc">Deep archive search through darknet dumps, paste sites, and indexed leaks.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+          </svg>
+        </div>
+        <h3 class="tool-name">Domain Lookup</h3>
+        <p class="tool-desc">Analyze WHOIS records, historical DNS changes, subdomains, and SSL entries.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+        </div>
+        <h3 class="tool-name">Image GeoLocation</h3>
+        <p class="tool-desc">Extract EXIF metadata and analyze visual landmarks to locate coordinates.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <rect x="2" y="4" width="20" height="12" rx="2"></rect>
+            <path d="M6 20h12"></path>
+            <path d="M12 16v4"></path>
+          </svg>
+        </div>
+        <h3 class="tool-name">Machine View</h3>
+        <p class="tool-desc">Inspect open ports, active services, vulnerabilities, and host banners.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+          </svg>
+        </div>
+        <h3 class="tool-name">Tiktok OSINT</h3>
+        <p class="tool-desc">Resolve user IDs, creation times, upload habits, and connected phone numbers.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M12 2C8 2 6 4.5 6 8c0 2-1 3-2 3.5 1 .5 1.5 1 1.5 2 0 1-1 1.5-1.5 2 1.5.5 3 0 4 1 1 1 2.5 1.5 4 1.5s3-.5 4-1.5c1-1 2.5-.5 4-1-.5-.5-1.5-1-1.5-2 0-1 .5-1.5 1.5-2-1-.5-2-1.5-2-3.5 0-3.5-2-6-6-6z"></path>
+          </svg>
+        </div>
+        <h3 class="tool-name">SnapChat OSINT</h3>
+        <p class="tool-desc">Inspect Bitmoji avatars, registration dates, story uploads, and linked accounts.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+          </svg>
+        </div>
+        <h3 class="tool-name">Twitter OSINT</h3>
+        <p class="tool-desc">Investigate account IDs, historical handles, tweets, interactions, and metrics.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+            <line x1="12" y1="11" x2="12" y2="17"></line>
+            <line x1="9" y1="14" x2="15" y2="14"></line>
+          </svg>
+        </div>
+        <h3 class="tool-name">Case File</h3>
+        <p class="tool-desc">Organize intelligence, nodes, screenshots, and indicators into a single dossier.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="graph-section" class="investigation-section reveal">
+    <div class="investigation-heading-block">
+      <span class="investigation-category-tag">CORRELATION</span>
+      <h2 class="investigation-main-title">Identity Correlation Graph</h2>
+      <p class="investigation-main-desc">Map identifiers, leaked associations, and pivot points in a unified visual constellation.</p>
+    </div>
+
+    <div class="investigation-stage">
+      <svg class="graph-svg-lines" viewBox="0 0 1100 620" fill="none" preserveAspectRatio="none">
+        <path d="M 550 320 Q 380 230 280 160" stroke="rgba(255, 255, 255, 0.2)" stroke-width="1.2" stroke-dasharray="3 3"/>
+        <path d="M 550 320 Q 330 315 210 330" stroke="rgba(255, 255, 255, 0.2)" stroke-width="1.2" stroke-dasharray="3 3"/>
+        <path d="M 550 320 Q 390 410 330 500" stroke="rgba(255, 255, 255, 0.2)" stroke-width="1.2" stroke-dasharray="3 3"/>
+        <path d="M 550 320 Q 720 230 820 160" stroke="rgba(255, 255, 255, 0.2)" stroke-width="1.2" stroke-dasharray="3 3"/>
+        <path d="M 550 320 Q 770 315 890 330" stroke="rgba(255, 255, 255, 0.2)" stroke-width="1.2" stroke-dasharray="3 3"/>
+        <path d="M 550 320 Q 710 410 770 500" stroke="rgba(255, 255, 255, 0.2)" stroke-width="1.2" stroke-dasharray="3 3"/>
+        <path d="M 280 160 Q 240 240 210 330" stroke="rgba(255, 255, 255, 0.08)" stroke-width="0.8"/>
+        <path d="M 820 160 Q 860 240 890 330" stroke="rgba(255, 255, 255, 0.08)" stroke-width="0.8"/>
+      </svg>
+
+      <div class="cluster-bg-nodes">
+        <span class="node-tag" style="top: 20px; left: 80px;">BreachDirectory</span>
+        <span class="node-tag" style="top: 55px; left: 240px;">LeakCheck</span>
+        <span class="node-tag" style="top: 240px; left: 60px;">LeakOSINT</span>
+        <span class="node-tag" style="top: 260px; left: 260px;">SnusBase</span>
+        <span class="node-tag" style="top: 140px; left: 290px;">HudsonRock</span>
+
+        <span class="cluster-orb" style="top: 30px; left: 60px;"></span>
+        <span class="cluster-orb" style="top: 90px; left: 30px;"></span>
+        <span class="cluster-orb" style="top: 160px; left: 50px;"></span>
+        <span class="cluster-orb" style="top: 70px; left: 220px;"></span>
+        <span class="cluster-orb" style="top: 130px; left: 330px;"></span>
+        <span class="cluster-orb" style="top: 250px; left: 40px;"></span>
+        <span class="cluster-orb" style="top: 280px; left: 310px;"></span>
+      </div>
+
+      <div class="central-poly-icon">
+        <svg class="sphere-svg" viewBox="0 0 130 130" fill="none">
+          <circle cx="65" cy="65" r="54" stroke="rgba(255, 255, 255, 0.15)" stroke-width="1"/>
+          <ellipse cx="65" cy="65" rx="54" ry="24" stroke="rgba(255, 255, 255, 0.2)" stroke-width="0.8"/>
+          <ellipse cx="65" cy="65" rx="24" ry="54" stroke="rgba(255, 255, 255, 0.2)" stroke-width="0.8"/>
+          <line x1="65" y1="11" x2="65" y2="119" stroke="rgba(255, 255, 255, 0.12)" stroke-width="0.8"/>
+          <line x1="11" y1="65" x2="119" y2="65" stroke="rgba(255, 255, 255, 0.12)" stroke-width="0.8"/>
+          <polygon points="65,15 110,40 110,90 65,115 20,90 20,40" stroke="rgba(255, 255, 255, 0.28)" stroke-width="1"/>
+          <polygon points="65,25 100,65 65,105 30,65" stroke="rgba(255, 255, 255, 0.22)" stroke-width="0.8"/>
+        </svg>
+        <div class="sphere-center-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+            <circle cx="12" cy="13" r="2.5"/>
+            <path d="M14 15l2 2"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="central-query-pill">
+        <span class="query-tag-sub">QUERY</span>
+        <span class="query-val-text">j***@gmail.com</span>
+      </div>
+
+      <div class="extract-card card-username">
+        <span class="extract-label">USERNAME</span>
+        <span class="extract-val">n0ct**rn</span>
+      </div>
+
+      <div class="extract-card card-ip">
+        <span class="extract-label">IP</span>
+        <span class="extract-val">91.212.**.**</span>
+      </div>
+
+      <div class="extract-card card-phone">
+        <span class="extract-label">PHONE</span>
+        <span class="extract-val">+90 5** ***</span>
+      </div>
+
+      <div class="extract-card card-breach">
+        <span class="extract-label">BREACH</span>
+        <span class="extract-val">Collection#1</span>
+      </div>
+
+      <div class="extract-card card-discord">
+        <span class="extract-label">DISCORD</span>
+        <span class="extract-val">id: 850*******</span>
+      </div>
+
+      <div class="extract-card card-stealer">
+        <span class="extract-label">STEALER</span>
+        <span class="extract-val">log · 2.1M</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" class="compare-section reveal">
+    <div class="compare-header-row">
+      <div>
+        <span class="compare-tag">BENCHMARK</span>
+        <h2 class="compare-title">One platform instead of six subscriptions.</h2>
+      </div>
+      <p class="compare-desc">
+        An illustrative comparison of platform capabilities.
+      </p>
+    </div>
+
+    <div class="compare-table-frame">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>CAPABILITY</th>
+            <th class="col-highlight">Extorted <span class="Extorted-badge">ACTIVE</span></th>
+            <th>DEHASHED</th>
+            <th>LEAKCHECK</th>
+            <th>INTELX</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Records</td>
+            <td class="col-highlight">943B+</td>
+            <td>18B+</td>
+            <td>19B+</td>
+            <td>300B+</td>
+          </tr>
+          <tr>
+            <td>External APIs</td>
+            <td class="col-highlight">62</td>
+            <td>1</td>
+            <td>1</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td>Local Database</td>
+            <td class="col-highlight"><span class="check-mark">✓</span></td>
+            <td><span class="cross-mark">✕</span></td>
+            <td><span class="cross-mark">✕</span></td>
+            <td><span class="cross-mark">✕</span></td>
+          </tr>
+          <tr>
+            <td>No Logs</td>
+            <td class="col-highlight"><span class="check-mark">✓</span></td>
+            <td><span class="cross-mark">✕</span></td>
+            <td><span class="cross-mark">✕</span></td>
+            <td><span class="cross-mark">✕</span></td>
+          </tr>
+          <tr>
+            <td>Crypto Payments</td>
+            <td class="col-highlight"><span class="check-mark">✓</span></td>
+            <td><span class="cross-mark">✕</span></td>
+            <td><span class="check-mark">✓</span></td>
+            <td><span class="cross-mark">✕</span></td>
+          </tr>
+          <tr>
+            <td>Stealer Logs</td>
+            <td class="col-highlight"><span class="check-mark">✓</span></td>
+            <td><span class="cross-mark">✕</span></td>
+            <td><span class="check-mark">✓</span></td>
+            <td><span class="check-mark">✓</span></td>
+          </tr>
+          <tr>
+            <td>Parallel Queries</td>
+            <td class="col-highlight"><span class="check-mark">✓</span></td>
+            <td><span class="cross-mark">✕</span></td>
+            <td><span class="cross-mark">✕</span></td>
+            <td><span class="cross-mark">✕</span></td>
+          </tr>
+          <tr>
+            <td>Identity Correlation Graph</td>
+            <td class="col-highlight"><span class="check-mark">✓</span></td>
+            <td><span class="cross-mark">✕</span></td>
+            <td><span class="cross-mark">✕</span></td>
+            <td><span class="cross-mark">✕</span></td>
+          </tr>
+          <tr>
+            <td>Pricing</td>
+            <td class="col-highlight">$35 Lifetime</td>
+            <td>$5.49 / mo</td>
+            <td>€7.49 / mo</td>
+            <td>€2,500 / yr</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing-section reveal">
+    <div class="pricing-header">
+      <h2 class="pricing-title">Explore Plans</h2>
+      <p class="pricing-desc">Choose a plan to see its price and crypto payment options.</p>
+
+      <div class="pricing-toggle-wrap">
+        <button type="button" class="billing-toggle-btn active" data-period="lifetime">Lifetime</button>
+        <button type="button" class="billing-toggle-btn" data-period="monthly">Monthly</button>
+      </div>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="pricing-card plan-tier" data-tier="lifetime">
+        <div class="plan-badge">POPULAR</div>
+        <h3 class="plan-name">Basic Lifetime</h3>
+        <div class="plan-price"><strong>$40</strong> <span>/ one-time</span></div>
+        <p class="plan-info">Permanent baseline access with no recurring subscription fees.</p>
+        <ul class="plan-features">
+          <li>✓ 48 External APIs</li>
+          <li>✓ 15 Machine Views A Day</li>
+          <li>✓ 50 IntelX Lookups A Day</li>
+          <li>✓ DashBoard Access</li>
+        </ul>
+        <button class="btn-checkout" type="button">Choose Basic Lifetime</button>
+      </div>
+
+      <div class="pricing-card featured plan-tier" data-tier="lifetime">
+        <div class="plan-badge premium">ENTERPRISE</div>
+        <h3 class="plan-name">Pro Lifetime</h3>
+        <div class="plan-price"><strong>$75</strong> <span>/ one-time</span></div>
+        <p class="plan-info">Maximum lookups, full external connectors, and priority access forever.</p>
+        <ul class="plan-features">
+          <li>✓ 63 External APIs</li>
+          <li>✓ 30 Machine Views A Day</li>
+          <li>✓ 375 IntelX Lookups A Day</li>
+          <li>✓ DashBoard Access</li>
+        </ul>
+        <button class="btn-checkout primary" type="button">Choose Pro Lifetime</button>
+      </div>
+
+      <div class="pricing-card plan-tier" data-tier="monthly" hidden>
+        <div class="plan-badge">MONTHLY</div>
+        <h3 class="plan-name">Basic Monthly</h3>
+        <div class="plan-price"><strong>$25</strong> <span>/ month</span></div>
+        <p class="plan-info">Standard monthly access to core intelligence modules.</p>
+        <ul class="plan-features">
+          <li>✓ 50 External APIs</li>
+          <li>✓ 10 Machine Views A Day</li>
+          <li>✓ 25 IntelX Lookups A Day</li>
+          <li>✓ DashBoard Access</li>
+        </ul>
+        <button class="btn-checkout" type="button">Choose Basic Monthly</button>
+      </div>
+
+      <div class="pricing-card featured plan-tier" data-tier="monthly" hidden>
+        <div class="plan-badge premium">PRO</div>
+        <h3 class="plan-name">Pro Monthly</h3>
+        <div class="plan-price"><strong>$35</strong> <span>/ month</span></div>
+        <p class="plan-info">Higher daily limits for regular active investigations.</p>
+        <ul class="plan-features">
+          <li>✓ 62 External APIs</li>
+          <li>✓ 20 Machine Views A Day</li>
+          <li>✓ 100 IntelX Lookups A Day</li>
+          <li>✓ DashBoard Access</li>
+        </ul>
+        <button class="btn-checkout primary" type="button">Choose Pro Monthly</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq-section reveal">
+    <div class="faq-heading-block">
+      <span class="faq-category-tag">KNOWLEDGE BASE</span>
+      <h2 class="faq-main-title">Frequently Asked Questions</h2>
+      <p class="faq-main-desc">Answers about the dashboard and plan previews.</p>
+    </div>
+
+    <div class="faq-container">
+      <details class="faq-item">
+        <summary class="faq-question">
+         What’s available in Extorted?
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </summary>
+        <div class="faq-answer">
+          Browse the modules and plans, or create a local account to see your profile.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-question">
+         Does the preview collect information?
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </summary>
+        <div class="faq-answer">
+          Accounts are stored on this computer. The search preview shows Alex Morgan Monroe’s example profile.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-question">
+         What will the dashboard show?
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </summary>
+        <div class="faq-answer">
+          Open Identity or Records to see the corresponding profile details.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-question">
+         Can I purchase a plan?
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </summary>
+        <div class="faq-answer">
+          Checkout lists SOL, LTC, USDT on Ethereum, and BTC. Payments are currently unavailable.
+        </div>
+      </details>
+    </div>
+  </section>
+  <dialog class="checkout-dialog" id="checkout-dialog" aria-labelledby="checkout-title">
+    <header class="checkout-header">
+      <h2 id="checkout-title">Checkout</h2>
+      <form method="dialog"><button class="checkout-close" aria-label="Close checkout">×</button></form>
+    </header>
+    <div class="checkout-body">
+      <section class="checkout-summary" aria-labelledby="checkout-summary-title">
+        <h3 id="checkout-summary-title">Order summary</h3>
+        <p id="checkout-plan"></p>
+        <div class="checkout-total">
+          <p class="checkout-price"><strong id="checkout-price"></strong> <span>USD</span></p>
+          <p id="checkout-period"></p>
+        </div>
+      </section>
+      <fieldset class="checkout-payment">
+        <legend>Payment method</legend>
+        <label class="checkout-coin">
+          <input type="radio" name="checkout-coin" value="SOL" checked>
+          <span class="checkout-coin-card"><span class="checkout-coin-icon coin-sol"><img src="data:image/png;base64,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" alt="" width="22" height="18"></span><span class="checkout-coin-info"><strong>SOL</strong>Solana</span></span>
+        </label>
+        <label class="checkout-coin">
+          <input type="radio" name="checkout-coin" value="LTC">
+          <span class="checkout-coin-card"><span class="checkout-coin-icon coin-ltc"><img src="data:image/png;base64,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" alt="" width="27" height="27"></span><span class="checkout-coin-info"><strong>LTC</strong>Litecoin</span></span>
+        </label>
+        <label class="checkout-coin">
+          <input type="radio" name="checkout-coin" value="USDT">
+          <span class="checkout-coin-card"><span class="checkout-coin-icon coin-usdt"><img src="data:image/png;base64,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" alt="" width="27" height="27"></span><span class="checkout-coin-info"><strong>USDT</strong>Ethereum</span></span>
+        </label>
+        <label class="checkout-coin">
+          <input type="radio" name="checkout-coin" value="BTC">
+          <span class="checkout-coin-card"><span class="checkout-coin-icon coin-btc"><img src="data:image/png;base64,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" alt="" width="27" height="27"></span><span class="checkout-coin-info"><strong>BTC</strong>Bitcoin</span></span>
+        </label>
+      </fieldset>
+    </div>
+    <div class="checkout-footer">
+      <div class="checkout-wallet-heading">
+        <h3>Wallet address</h3>
+        <span class="checkout-payment-status">Payment: Crypto</span>
+      </div>
+      <div class="checkout-address-row">
+        <div class="checkout-address-label">
+          <output id="checkout-currency">SOL</output>
+          <code id="checkout-address"></code>
+        </div>
+        <button class="checkout-action" id="checkout-copy" type="button">Copy</button>
+      </div>
+      <div class="checkout-confirmation-row">
+        <span>Confirmations</span>
+        <strong>0 / 4</strong>
+      </div>
+      <div class="checkout-confirmation-steps" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    </div>
+  </dialog>
+  <dialog class="auth-dialog" id="auth-dialog" aria-labelledby="auth-title">
+    <button type="button" id="auth-close" aria-label="Close account dialog">×</button>
+    <h2 id="auth-title">Log in</h2>
+    <form id="auth-form">
+      <label id="auth-name-field" hidden>Display name<input id="auth-display-name" maxlength="40" autocomplete="nickname"></label>
+      <label>Username<input id="auth-username" maxlength="24" autocomplete="username" required></label>
+      <label>Password<input id="auth-password" type="password" minlength="8" maxlength="128" autocomplete="current-password" required></label>
+      <p id="auth-message" role="status" hidden></p>
+      <button type="submit" class="btn-nav-primary" id="auth-submit">Log in</button>
+    </form>
+    <button type="button" class="btn-login" id="auth-switch">Create an account</button>
+  </dialog>
+</body>
+</html>
